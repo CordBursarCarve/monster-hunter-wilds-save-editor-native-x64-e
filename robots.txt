@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cordbursarcarve.github.io/monster-hunter-wilds-save-editor-native-x64-e/sitemap.xml
